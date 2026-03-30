@@ -32,21 +32,11 @@ Zvec is an open-source, high-performance, lightweight in-process vector database
 
 ### Install as AI Agent Skill
 
-**Via Qoder CLI (Recommended):**
 
 ```bash
 npx skills add @zvec/agent-skills --skill "zvec"
 ```
 
-**Manual Installation:**
-
-```bash
-# Clone the repository
-git clone https://github.com/zvec-ai/agent-skills.git
-
-# Copy to skills directory
-cp -r agent-skills/skills/zvec ~/.qoder/skills/
-```
 
 ### Install Zvec Package
 
