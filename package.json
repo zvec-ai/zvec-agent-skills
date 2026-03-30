@@ -1,0 +1,47 @@
+{
+  "name": "@zvec/agent-skills",
+  "version": "0.0.0",
+  "description": "Official AI Agent skills for building with Zvec vector database",
+  "main": "",
+  "files": [
+    "skills/",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "build": "bun run scripts/build-skills.ts",
+    "prepublishOnly": "bun run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zvec-ai/agent-skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zvec-ai/agent-skills/issues"
+  },
+  "homepage": "https://github.com/zvec-ai/agent-skills#readme",
+  "dependencies": {
+    "@zvec/zvec": "0.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "zvec",
+    "vector-database",
+    "ai-agent",
+    "skill",
+    "semantic-search",
+    "rag",
+    "embedding",
+    "similarity-search",
+    "multimodal-search"
+  ],
+  "author": "Zvec Team",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
