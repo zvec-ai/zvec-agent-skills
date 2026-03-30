@@ -35,7 +35,7 @@ Zvec is an open-source, high-performance, lightweight in-process vector database
 **Via Qoder CLI (Recommended):**
 
 ```bash
-npx skills add zvec-agent-skills --skill "zvec"
+npx skills add @zvec/agent-skills --skill "zvec"
 ```
 
 **Manual Installation:**
@@ -264,7 +264,7 @@ results = collection.query(
 
 ## Best Practices
 
-For detailed usage guidelines in Claude Code and Claude Desktop, see [CLAUDE_BEST_PRACTICES.md](./CLAUDE_BEST_PRACTICES.md).
+For detailed usage guidelines in Claude Code and Claude Desktop, see [CLAUDE.md](./CLAUDE.md).
 
 ### Quick Tips
 
