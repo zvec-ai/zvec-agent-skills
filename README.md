@@ -1,7 +1,7 @@
 # Zvec Agent Skills
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Python](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![Node.js](https://img.shields.io/badge/node.js-16+-green.svg)](https://nodejs.org/)
 [![GitHub](https://img.shields.io/badge/GitHub-zvec--ai/agent--skills-black.svg)](https://github.com/zvec-ai/agent-skills)
 
@@ -273,7 +273,6 @@ This project is licensed under the [Apache License 2.0](LICENSE).
 ## Related Links
 
 - [GitHub Repository](https://github.com/zvec-ai/agent-skills)
-- [Issue Tracker](https://github.com/zvec-ai/agent-skills/issues)
 - [Zvec Official Documentation](https://zvec.org/en/docs/)
 - [Zvec Python API](https://zvec.org/api-reference/python/)
 - [Zvec Node.js API](https://zvec.org/api-reference/nodejs/)
