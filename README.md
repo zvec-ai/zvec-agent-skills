@@ -34,7 +34,7 @@ Zvec is an open-source, high-performance, lightweight in-process vector database
 
 
 ```bash
-npx skills add @zvec/agent-skills --skill "zvec"
+npx skills add github:zvec-ai/zvec-agent-skills --skill "zvec"
 ```
 
 
